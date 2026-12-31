@@ -1,0 +1,9 @@
+po_line,vendor,invoice,ordered,received,prior_qty,qty,po_price,invoice_price,buyer,receiver,vendor_editor,payment_approver
+P01-10,V1,A01,100,100,60,40,25,25,U1,U2,U3,U4
+P02-10,V2,A02,100,80,60,30,25,25,U1,U2,U3,U4
+P03-10,V1,A03,100,100,0,100,25,26,U1,U2,U3,U4
+P04-10,V2,A04,50,50,0,50,10,10,U1,U2,U3,U4
+P05-10,V1,A05,50,50,0,50,10,10,U1,U1,U3,U4
+P06-10,V1,A06,50,50,0,50,10,10,U1,U2,U3,U3
+P07-10,V3,A07,100,100,80,30,25,25,U1,U2,U3,U4
+P08-10,V3,A04,50,50,0,50,10.00,10,U1,U2,U3,U4
